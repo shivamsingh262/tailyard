@@ -32,7 +32,9 @@ One terminal for your whole local dev stack: every log stream, every HTTP reques
 Homebrew (macOS and Linux):
 
 ```sh
-brew install --cask shivamsingh262/tap/tailyard
+brew tap shivamsingh262/tap
+brew trust shivamsingh262/tap   # Homebrew 7 and later only load casks from trusted taps
+brew install --cask tailyard
 ```
 
 Or download a binary for your platform from [Releases](https://github.com/shivamsingh262/tailyard/releases), or install with Go 1.24+:
